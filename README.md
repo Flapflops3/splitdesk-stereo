@@ -48,3 +48,5 @@ EQ 在分声道之前处理，自动衰减给提升的频段留出余量。以�
 输出是两路立体声 **2.0**。35 ms 的主机延迟是调试起点，实际同步取决于客户端解码、网络和设备摆位。项目源自一台 Windows 笔记本与一台 iPad 的实机听验；其他 Moonlight 客户端可按同一音频路径自行验证。副屏显示、VPN 和 Apple Music 账号设置由各自应用管理。
 
 [GPL-3.0-only](LICENSE) · [第三方素材与依赖](NOTICE.md)
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
