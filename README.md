@@ -1,3 +1,5 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong></p>
+
 ![SplitDesk Stereo · A pair of loudspeakers](.github/cover.png)
 
 **SplitDesk Stereo** sends the left channel to a Moonlight client and keeps the right channel on a Windows PC. Put the two devices on opposite sides of your desk, then balance them with independent faders and a six-band EQ
